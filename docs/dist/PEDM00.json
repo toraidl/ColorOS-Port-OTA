@@ -3,19 +3,19 @@
   "aliases": [
     "OPPO Find X3"
   ],
-  "version": "PEDM00_17.0.0.155(CN01)",
-  "romVersion": "PEDM00_17.0.0.155(CN01)",
+  "version": "PEDM00_17.0.0.156(CN01)",
+  "romVersion": "PEDM00_17.0.0.156(CN01)",
   "coloros": "17.0.0",
   "android": "17",
   "type": "official",
   "packageType": 0,
-  "size": 8873232127,
-  "md5": "76ca632b56dda0d209f8a503bfc7912e",
-  "url": "https://sourceforge.net/projects/coloros-port/files/ColorOS17/17.0.0.155/ota_full-PEDM00_17.0.0.155-PYB110-10172200-CN-2026-10-01-76ca632b56.zip/download",
-  "id": "PEDM00_17.0.0.155",
-  "versionTime": "2026.10.17",
-  "summary": "ColorOS 17.0.0.155 移植版更新，修复相机闪退，理论支持熔断机型刷入",
+  "size": 8873036823,
+  "md5": "f076927ab045e7d6dbadd3d5c48e14d8",
+  "url": "https://sourceforge.net/projects/coloros-port/files/ColorOS17/17.0.0.156/ota_full-PEDM00_17.0.0.156-PYB110-10201500-CN-2026-10-01-f076927ab0.zip/download",
+  "id": "PEDM00_17.0.0.156",
+  "versionTime": "2026.10.20",
+  "summary": "ColorOS 17.0.0.156 移植版更新：大师模式滤镜修复并新增多款滤镜、新版 XPAN 界面，底包升级至 PEDM00_14.0.0.2900",
   "displayName": "OPPO Find X3",
   "descriptionUrl": "https://toraidl.github.io/ColorOS-Port-OTA/index.html?v=15",
-  "description": "<h2>OPPO Find X3 (PEDM00) 17.0.0.155</h2>\n<p>基于 PYB110_17.0.0.155 制作。</p>\n<h3>系统</h3>\n<p>优化部分场景下的系统稳定性与流畅性。</p>\n<h3>更新包（17.0.0.155Patch02）</h3>\n<p>优化部分场景的系统稳定性。</p>\n<h3>内核</h3>\n<p>优化部分场景下卡死问题。（感谢 @xxtvrxx233）</p>\n<h3>刷入兼容性</h3>\n<p>理论支持熔断机型刷入，可跳过已熔断分区的刷入。</p>\n<h3>相机</h3>\n<p>修复相机应用闪退问题。</p>"
+  "description": "<h2>Oppo Find X3 (PEDM00) 17.0.0.156</h2>\n<p>基于 PYB110_17.0.0.155 制作。</p>\n<h3>相机</h3>\n<p>更新版本7.006.103</p>\n<p>修复大师模式滤镜面板不生效</p>\n<p>新增和光、霓虹、清新、复古、通透等多款滤镜</p>\n<p>新增新版XPAN界面</p>\n<h3>系统</h3>\n<p>优化部分场景的系统稳定性</p>\n<p>修复*#899#售后工具闪退</p>\n<h3>设置</h3>\n<p>修复关于页面电池容量显示9000mAh</p>\n<h3>防熔断支持</h3>\n<p>底包更新为PEDM00_14.0.0.2900</p>\n<p>刷机时校验设备 ARB 与包内固件是否一致：一致才刷 xbl/xbl_config，不一致则保留原机引导链（未熔断机型不会被熔断，已熔断机型也不会变砖）。</p>"
 }
